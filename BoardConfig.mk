@@ -81,6 +81,7 @@ TARGET_SYSTEM_PROP += device/nubia/nx513j/system.prop
 
 # Audio
 AUDIO_FEATURE_ENABLED_KPI_OPTIMIZE := true
+AUDIO_FEATURE_ENABLED_FLAC_OFFLOAD := false
 AUDIO_FEATURE_LOW_LATENCY_PRIMARY := true
 AUDIO_FEATURE_ENABLED_VOICE_CONCURRENCY := true
 AUDIO_FEATURE_ENABLED_WFD_CONCURRENCY := true
@@ -111,7 +112,7 @@ TARGET_HW_DISK_ENCRYPTION := true
 TARGET_NO_SD_ADOPT_ENCRYPTION := true
 
 #Remove # if cryptfs path not detected
-#TARGET_CRYPTFS_HW_PATH := device/qcom/common/cryptfs_hw
+TARGET_CRYPTFS_HW_PATH := vendor/qcom/opensource/cryptfs_hw
 
 # Enable dex-preoptimization to speed up first boot sequence
 ifeq ($(HOST_OS),linux)

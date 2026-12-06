@@ -107,3 +107,6 @@ sys.games.gt.prof=0
 
 # lazy dexopt, use on your own risk
 persist.sys.lazy.dexopt=0
+
+# Keep shimmed Adreno libs out of zygote
+ro.zygote.disable_gl_preload=1

@@ -34,7 +34,7 @@ on early-init
     insmod /sbin/qdrbg_module.ko
 
 on init
-    export LD_SHIM_LIBS "/system/lib/libcrypto.so|libboringssl-compat.so:/system/vendor/lib/libmmcamera2_sensor_modules.so|libzte_camera.so:/system/lib/libbuffer_manager.so|libzte_camera.so:/system/vendor/lib/libmmcamera2_stats_modules.so|libzte_camera.so:/system/lib64/libcrypto.so|libboringssl-compat.so:/system/vendor/lib64/egl/libEGL_adreno.so|libboringssl-compat.so:/system/vendor/lib64/libcne.so|libril_shim.so"
+    export LD_SHIM_LIBS "/system/vendor/lib/libmmcamera2_sensor_modules.so|libzte_camera.so:/system/lib/libbuffer_manager.so|libzte_camera.so:/system/vendor/lib/libmmcamera2_stats_modules.so|libzte_camera.so:/system/vendor/lib/libEGL_adreno.so|libboringssl-compat.so:/system/vendor/lib/libOpenCL.so|libboringssl-compat.so:/system/vendor/lib/libmmqjpeg_codec.so|libboringssl-compat.so:/system/lib/libams-1.1.7-mfr.so|libboringssl-compat.so:/system/vendor/lib/egl/libGLESv1_CM_adreno.so|libboringssl-compat.so:/system/vendor/lib/egl/libEGL_adreno.so|libboringssl-compat.so:/system/vendor/lib/egl/libGLESv2_adreno.so|libboringssl-compat.so:/system/vendor/lib/mediadrm/libwvdrmengine.so|libboringssl-compat.so:/system/vendor/lib64/libOpenCL.so|libboringssl-compat.so:/system/vendor/lib64/egl/libGLESv1_CM_adreno.so|libboringssl-compat.so:/system/vendor/lib64/egl/libEGL_adreno.so|libboringssl-compat.so:/system/vendor/lib64/egl/libGLESv2_adreno.so|libboringssl-compat.so"
 
     setprop persist.powermo.disfeature " "
 
