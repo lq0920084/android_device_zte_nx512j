@@ -778,10 +778,8 @@ vendor/lib/libmmcamera_t4ka3_eeprom.so
 vendor/lib/libmmcamera_t4kb3.so
 
 # Missing dependencies (stock NX513J)
-vendor/lib/libwvdrm_L3.so
 lib/libtihaptics.so
 lib64/libtihaptics.so
-vendor/lib/libWVStreamControlAPI_L3.so
 vendor/lib/libFileMux.so
 vendor/lib64/libFileMux.so
 vendor/lib/libasn1crt.so
