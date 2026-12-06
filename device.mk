@@ -223,9 +223,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.camera.cpp.duplication=false
 
-# GPS
-PRODUCT_PACKAGES += \
-    gps.msm8916
+# GPS: stock gps.default.so blob (see proprietary-files.txt); the source
+# gps.msm8916 HAL does not match the stock libloc_eng.
 
 # KeyHandler
 PRODUCT_PACKAGES += \
