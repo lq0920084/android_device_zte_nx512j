@@ -202,11 +202,3 @@ service tp_node /system/bin/sh /tp_node.sh
     write /sys/module/lowmemorykiller/parameters/vmpressure_file_min 81250
 
 # NX513J: AKM09911 compass daemon (used by the stock sensors HAL)
-# akmd09911 is not started automatically: with it running, opening the
-# camera hard-resets the phone (CM13, 2026-12-06). Start manually to test.
-service akmd /system/bin/akmd09911
-    class core
-    user root
-    group root system misc input
-    disabled
-    oneshot

@@ -1158,12 +1158,6 @@ service akmd09911 /system/bin/akmd09911
     group root
     oneshot
 
-#start the compass servie
-service akmd09911 /system/bin/akmd09911
-    class main
-    seclabel u:r:sensor:s0
-    oneshot
-
 #This is for the ThemeManager.
 service FontsWilluse /system/bin/sh /system/etc/fonts_check.sh
     class main
